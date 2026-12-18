@@ -13,10 +13,10 @@ window.mortgageBankData = {
       "conditions": "Ceníková sazba od, fixace 3 roky, LTV do 80 %. Zahrnuje slevu za aktivní účet a pojištění schopnosti splácet. Modelová splátka je bez pojistného.",
       "source": "https://www.moneta.cz/hypoteky/hypoteka",
       "checkedOn": "2026-12-14",
-      "checkedAt": "2026-12-17T03:54:53.991Z",
+      "checkedAt": "2026-12-18T03:12:52.797Z",
       "expiresOn": "2026-12-22",
       "status": "verified",
-      "lastAttemptAt": "2026-12-17T03:54:53.991Z",
+      "lastAttemptAt": "2026-12-18T03:12:52.797Z",
       "rateSource": "tomastik-index"
     },
     {
@@ -26,11 +26,11 @@ window.mortgageBankData = {
       "rate": 5.49,
       "conditions": "Veřejně uváděná sazba „od“. Konkrétní fixaci, LTV a podmínky zvýhodnění je nutné ověřit individuálně.",
       "source": "https://www.csas.cz/cs/osobni-finance/hypoteky/hypoteka",
-      "checkedOn": "2026-12-17",
-      "checkedAt": "2026-12-17T03:54:53.991Z",
-      "expiresOn": "2026-12-20",
+      "checkedOn": "2026-12-18",
+      "checkedAt": "2026-12-18T03:12:52.797Z",
+      "expiresOn": "2026-12-21",
       "status": "verified",
-      "lastAttemptAt": "2026-12-17T03:54:53.991Z"
+      "lastAttemptAt": "2026-12-18T03:12:52.797Z"
     },
     {
       "id": "kb",
@@ -39,11 +39,11 @@ window.mortgageBankData = {
       "rate": 5.69,
       "conditions": "Sazba „od“ při příjmu na účet KB, rizikovém životním pojištění a pojištění nemovitosti u Komerční pojišťovny a PENB A/B. Konkrétní fixaci a LTV ověříme.",
       "source": "https://www.kb.cz/cs/obcane/pujcky/hypoteky/hypoteka",
-      "checkedOn": "2026-12-17",
-      "checkedAt": "2026-12-17T03:54:53.991Z",
-      "expiresOn": "2026-12-20",
+      "checkedOn": "2026-12-18",
+      "checkedAt": "2026-12-18T03:12:52.797Z",
+      "expiresOn": "2026-12-21",
       "status": "verified",
-      "lastAttemptAt": "2026-12-17T03:54:53.991Z"
+      "lastAttemptAt": "2026-12-18T03:12:52.797Z"
     }
   ],
   "automatic": true
