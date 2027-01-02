@@ -13,10 +13,10 @@ window.mortgageBankData = {
       "conditions": "Ceníková sazba od, fixace 3 roky, LTV do 80 %. Zahrnuje slevu za aktivní účet a pojištění schopnosti splácet. Modelová splátka je bez pojistného.",
       "source": "https://www.moneta.cz/hypoteky/hypoteka",
       "checkedOn": "2026-12-28",
-      "checkedAt": "2027-01-01T04:39:47.337Z",
+      "checkedAt": "2027-01-02T04:03:26.887Z",
       "expiresOn": "2027-01-05",
       "status": "verified",
-      "lastAttemptAt": "2027-01-01T04:39:47.337Z",
+      "lastAttemptAt": "2027-01-02T04:03:26.887Z",
       "rateSource": "tomastik-index"
     },
     {
@@ -26,11 +26,11 @@ window.mortgageBankData = {
       "rate": 5.49,
       "conditions": "Veřejně uváděná sazba „od“. Konkrétní fixaci, LTV a podmínky zvýhodnění je nutné ověřit individuálně.",
       "source": "https://www.csas.cz/cs/osobni-finance/hypoteky/hypoteka",
-      "checkedOn": "2027-01-01",
-      "checkedAt": "2027-01-01T04:39:47.337Z",
-      "expiresOn": "2027-01-04",
+      "checkedOn": "2027-01-02",
+      "checkedAt": "2027-01-02T04:03:26.887Z",
+      "expiresOn": "2027-01-05",
       "status": "verified",
-      "lastAttemptAt": "2027-01-01T04:39:47.337Z"
+      "lastAttemptAt": "2027-01-02T04:03:26.887Z"
     },
     {
       "id": "kb",
@@ -42,8 +42,8 @@ window.mortgageBankData = {
       "checkedOn": "2027-01-01",
       "checkedAt": "2027-01-01T04:39:47.337Z",
       "expiresOn": "2027-01-04",
-      "status": "verified",
-      "lastAttemptAt": "2027-01-01T04:39:47.337Z"
+      "status": "unavailable",
+      "lastAttemptAt": "2027-01-02T04:03:26.887Z"
     }
   ],
   "automatic": true
